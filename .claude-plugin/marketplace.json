@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "designfit",
+  "description": "Free design skills for AI agents from DesignFIT, the design studio by SearchFIT.",
+  "owner": {
+    "name": "DesignFIT",
+    "email": "hi@designfit.ai"
+  },
+  "plugins": [
+    {
+      "name": "designfit-craft",
+      "source": "./plugins/designfit-craft",
+      "description": "Helps your agent build screens that look designed rather than generated: a seven-step workflow, the six common ways AI-made UI goes wrong, 36 rules with the reason for each, a review checklist and a screenshot check.",
+      "version": "1.0.0",
+      "author": { "name": "DesignFIT" },
+      "homepage": "https://designfit.ai/resources/design-skill",
+      "category": "design",
+      "keywords": ["design", "ui", "frontend", "landing-page", "dashboard", "motion", "review"]
+    }
+  ]
+}
