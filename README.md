@@ -23,7 +23,7 @@ Copy `plugins/designfit-craft/skills/designfit-craft` into the skills folder you
 
 The skill is instructions and reference files in Markdown. It doesn't install anything, call any service or send any data.
 
-It includes one optional script, `skills/designfit-craft/scripts/check.mjs`. Your agent runs it only when it reaches the review step, and only if you have Playwright installed (`npm i -D playwright`). The script opens the page address you give it (usually your own local dev server) in a headless Chromium browser on your machine. It saves screenshots to a local folder and prints a list of layout problems. It doesn't send anything to DesignFIT or anyone else, and it doesn't install anything itself.
+The plugin ships no scripts or programs. `references/screenshot-check.md` holds the code of an optional screenshot check as text. At the review step your agent can save it in your project and run it, which needs Playwright (`npm i -D playwright`). It opens the page address you give it (usually your own local dev server) in a headless Chromium browser on your machine, saves screenshots to a local folder and prints a list of layout problems. It doesn't send anything to DesignFIT or anyone else, and it doesn't install anything itself.
 
 ### Make it yours
 

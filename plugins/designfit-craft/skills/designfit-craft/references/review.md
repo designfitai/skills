@@ -1,6 +1,6 @@
 # Review checklist
 
-Do this by looking at screenshots, not by reading the code. Run `node scripts/check.mjs <url>` for screenshots at 375, 768 and 1440px, then go through the list. Fix, re-shoot, look again.
+Do this by looking at screenshots, not by reading the code. Run the screenshot check (`node design-check.mjs <url>`, saved from screenshot-check.md) for screenshots at 375, 768 and 1440px, then go through the list. Fix, re-shoot, look again.
 
 ## Squint test
 - [ ] Blur your eyes (or scale the screenshot to 25%). Is the one most important thing still the first thing you see?

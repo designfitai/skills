@@ -1,9 +1,23 @@
+# Screenshot check
+
+A small Node script that takes a full-page screenshot at phone (375px), tablet (768px) and desktop (1440px) width, and lists elements wider than the screen and text that spills out of its box. It finds broken layouts, not dull ones, so look at the screenshots afterwards and go through review.md.
+
+The skill ships it here as text. To use it, save the code below in the project you are working on as `design-check.mjs`, then:
+
+```sh
+npm i -D playwright && npx playwright install chromium
+node design-check.mjs http://localhost:3000 [out-dir]
+```
+
+It needs Node 18+ and Playwright. It opens only the address you pass it, in a headless browser on your own machine, saves PNGs to a local folder (`design-check/` by default) and prints the problems it finds. It sends nothing anywhere and installs nothing itself. It exits with 2 when it finds problems, 0 when it doesn't.
+
+```js
 #!/usr/bin/env node
 /**
  * DesignFIT craft: screenshot check.
  *
  *   npm i -D playwright && npx playwright install chromium
- *   node scripts/check.mjs http://localhost:3000 [out-dir]
+ *   node design-check.mjs http://localhost:3000 [out-dir]
  *
  * Takes a full-page screenshot at phone, tablet and desktop width, and reports
  * elements wider than the viewport (sideways scrolling) and text that spills
@@ -16,7 +30,7 @@ import { join } from "node:path"
 const url = process.argv[2]
 const out = process.argv[3] ?? "design-check"
 if (!url) {
-  console.error("Usage: node scripts/check.mjs <url> [out-dir]")
+  console.error("Usage: node design-check.mjs <url> [out-dir]")
   process.exit(1)
 }
 
@@ -88,3 +102,4 @@ for (const vp of widths) {
 await browser.close()
 console.log(`\n${problems ? `${problems} problem(s) found.` : "All clear."} Now open the screenshots and go through references/review.md.`)
 process.exit(problems ? 2 : 0)
+```

@@ -17,8 +17,7 @@ Then ask for UI as usual ("build a pricing page", "this dashboard looks generic,
 ## What's inside
 
 - `SKILL.md`: the workflow, the six ways generated UI fails, and the rules, each with its reason
-- `references/`: a token sheet, motion timings, faux product UI, and the review checklist
-- `scripts/check.mjs`: screenshots a page at phone, tablet and desktop width and flags layout breaks (needs Node 18+ and Playwright)
+- `references/`: a token sheet, motion timings, faux product UI, the review checklist, and a screenshot check (code your agent saves and runs; it shoots a page at phone, tablet and desktop width and flags layout breaks, needs Node 18+ and Playwright)
 
 ## Make it yours
 

@@ -36,7 +36,7 @@ Do these in order. Steps 1 to 4 happen before you write any markup.
 4. **Content.** Write the real headline, labels and button text before laying them out. Real words change layouts; lorem ipsum hides problems. In mock-ups, use a few real strings and grey placeholder bars for the rest.
 5. **Build.** Lay out with the spacing scale, then type, then colour, in that order. Colour last stops you using it to fix weak hierarchy.
 6. **Motion.** Add only motion that has a cause: a click, a state change, something arriving or leaving. Default to none.
-7. **Review.** Look at it. Take screenshots at 375, 768 and 1440 px wide (scripts/check.mjs does this), in light and dark if both exist, with empty, loading, error and long-content states. Go through references/review.md. Fix, and look again. Never call a screen done from the code alone.
+7. **Review.** Look at it. Take screenshots at 375, 768 and 1440 px wide (the screenshot check in references/screenshot-check.md does this), in light and dark if both exist, with empty, loading, error and long-content states. Go through references/review.md. Fix, and look again. Never call a screen done from the code alone.
 
 ## Rules
 
@@ -104,4 +104,4 @@ Write the correction down as a new rule with its reason, in the project's own no
 - references/motion.md: durations, easings and patterns.
 - references/mockups.md: building product illustrations that look real.
 - references/review.md: the checklist for the review step.
-- scripts/check.mjs: screenshots a page at three widths and flags text that overflows its box and elements wider than the viewport.
+- references/screenshot-check.md: a script to save in the project and run; it screenshots a page at three widths and flags text that overflows its box and elements wider than the viewport.
