@@ -1,9 +1,9 @@
 {
   "name": "designfit-craft",
   "displayName": "DesignFIT Craft",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Helps your agent build screens that look designed rather than generated: a workflow, the common mistakes, rules with reasons, a review checklist and a screenshot check.",
-  "author": { "name": "DesignFIT", "email": "hi@designfit.ai", "url": "https://designfit.ai" },
+  "author": { "name": "DesignFIT", "url": "https://designfit.ai" },
   "homepage": "https://designfit.ai/resources/design-skill",
   "repository": "https://github.com/designfitai/skills",
   "license": "MIT",

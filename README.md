@@ -4,7 +4,7 @@ Free skills from [DesignFIT](https://designfit.ai), the design studio by SearchF
 
 ## designfit-craft
 
-Your coding agent can already build screens that work. This skill helps it build screens that look like a designer was involved. It gives the agent a seven-step workflow, names the six usual ways AI-made screens go wrong, and lists 36 rules, each with the reason behind it. It also has a review checklist and a small script that screenshots your page at three widths and points out layout breaks.
+Your coding agent can already build screens that work. This skill helps it build screens that look like a designer was involved. It gives the agent a seven-step workflow, names the six usual ways AI-made screens go wrong, and lists 36 rules, each with the reason behind it. It also has a review checklist and a screenshot check that looks at your page at three widths for layout breaks.
 
 More about it, with before and after examples: https://designfit.ai/resources/design-skill
 
@@ -23,7 +23,7 @@ Copy `plugins/designfit-craft/skills/designfit-craft` into the skills folder you
 
 The skill is instructions and reference files in Markdown. It doesn't install anything, call any service or send any data.
 
-The plugin ships no scripts or programs. `references/screenshot-check.md` holds the code of an optional screenshot check as text. At the review step your agent can save it in your project and run it, which needs Playwright (`npm i -D playwright`). It opens the page address you give it (usually your own local dev server) in a headless Chromium browser on your machine, saves screenshots to a local folder and prints a list of layout problems. It doesn't send anything to DesignFIT or anyone else, and it doesn't install anything itself.
+The plugin ships no scripts or programs. At the review step, `references/screenshot-check.md` asks your agent to screenshot the page it built at phone, tablet and desktop width with whatever browser or screenshot tool it already has, and to look for layout breaks.
 
 ### Make it yours
 

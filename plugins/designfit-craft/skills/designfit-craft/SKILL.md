@@ -1,12 +1,11 @@
 ---
 name: designfit-craft
 description: Makes interfaces an agent builds look designed rather than generated. Use when building or restyling any screen, such as a landing page, dashboard, form, component, email or product mock-up, or when the user says a UI looks generic, cluttered, flat or "AI-made". Covers choosing a look, hierarchy, type, colour, spacing, copy, motion, faux product UI, and reviewing the result in screenshots before calling it done.
-license: MIT. Free to use and share. Made by DesignFIT (https://designfit.ai).
-compatibility: Any agent that writes front-end code (Claude Code, Cursor, Codex, Gemini CLI and others). The optional check script needs Node 18+ and Playwright.
+license: MIT. Free to use and share. Made by DesignFIT.
+compatibility: Any agent that writes front-end code. The review step works best with a browser or screenshot tool.
 metadata:
   author: DesignFIT
   version: "1.0"
-  website: https://designfit.ai/resources
 ---
 
 # DesignFIT craft
@@ -36,7 +35,7 @@ Do these in order. Steps 1 to 4 happen before you write any markup.
 4. **Content.** Write the real headline, labels and button text before laying them out. Real words change layouts; lorem ipsum hides problems. In mock-ups, use a few real strings and grey placeholder bars for the rest.
 5. **Build.** Lay out with the spacing scale, then type, then colour, in that order. Colour last stops you using it to fix weak hierarchy.
 6. **Motion.** Add only motion that has a cause: a click, a state change, something arriving or leaving. Default to none.
-7. **Review.** Look at it. Take screenshots at 375, 768 and 1440 px wide (the screenshot check in references/screenshot-check.md does this), in light and dark if both exist, with empty, loading, error and long-content states. Go through references/review.md. Fix, and look again. Never call a screen done from the code alone.
+7. **Review.** Look at it. Take screenshots at 375, 768 and 1440 px wide (the screenshot check in references/screenshot-check.md says how), in light and dark if both exist, with empty, loading, error and long-content states. Go through references/review.md. Fix, and look again. Never call a screen done from the code alone.
 
 ## Rules
 
@@ -104,4 +103,4 @@ Write the correction down as a new rule with its reason, in the project's own no
 - references/motion.md: durations, easings and patterns.
 - references/mockups.md: building product illustrations that look real.
 - references/review.md: the checklist for the review step.
-- references/screenshot-check.md: a script to save in the project and run; it screenshots a page at three widths and flags text that overflows its box and elements wider than the viewport.
+- references/screenshot-check.md: how to screenshot a page at three widths and find text that overflows its box and elements wider than the screen.
